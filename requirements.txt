@@ -1,0 +1,8 @@
+
+langgraph
+langchain
+langchain-core
+langchain-openai
+ddgs
+mcp[cli]
+python-dotenv
